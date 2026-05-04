@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Admin Dashboard</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family:
+          Segoe UI,
+          Tahoma;
+      }
+
+      body {
+        display: flex;
+        height: 100vh;
+        background: #f1f5f9;
+      }
+
+      /* Sidebar */
+      .sidebar {
+        width: 270px;
+        background: #020617;
+        color: white;
+        padding: 25px;
+      }
+
+      .sidebar h2 {
+        text-align: center;
+        margin-bottom: 40px;
+        font-weight: 600;
+      }
+
+      .sidebar a {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 14px 16px;
+        text-decoration: none;
+        color: #cbd5e1;
+        border-radius: 10px;
+        margin-bottom: 12px;
+        transition: 0.3s;
+      }
+
+      .sidebar a i {
+        width: 22px;
+        text-align: center;
+      }
+
+      .sidebar a:hover,
+      .sidebar a.active {
+        background: #0ea5e9;
+        color: white;
+      }
+
+      /* Main */
+      .main {
+        flex: 1;
+        padding: 35px;
+        overflow-y: auto;
+      }
+
+      .main h1 {
+        color: #0f172a;
+        margin-bottom: 25px;
+      }
+
+      /* Stats */
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 25px;
+        margin-bottom: 40px;
+      }
+
+      .stat-card {
+        background: white;
+        padding: 25px;
+        border-radius: 18px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .stat-card i {
+        font-size: 32px;
+        padding: 18px;
+        border-radius: 50%;
+        color: white;
+      }
+
+      .students i {
+        background: #2563eb;
+      }
+      .applications i {
+        background: #22c55e;
+      }
+      .payments i {
+        background: #f59e0b;
+      }
+      .certificates i {
+        background: #8b5cf6;
+      }
+
+      .stat-info h3 {
+        font-size: 26px;
+        color: #020617;
+      }
+
+      .stat-info p {
+        font-size: 14px;
+        color: #64748b;
+      }
+
+      /* Section */
+      .section {
+        background: white;
+        padding: 25px;
+        border-radius: 18px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      }
+
+      .section h2 {
+        margin-bottom: 15px;
+        color: #0f172a;
+      }
+
+      .section p {
+        color: #475569;
+        font-size: 15px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>Admin Panel</h2>
+
+      <a class="active" href="#">
+        <i class="fa-solid fa-gauge"></i>
+        Dashboard
+      </a>
+
+      <a href="payments.html">
+        <i class="fa-solid fa-credit-card"></i>
+        Payments
+      </a>
+
+      <a href="interns.html">
+        <i class="fa-solid fa-users"></i>
+        List of Interns
+      </a>
+
+      <a href="verification.html">
+        <i class="fa-solid fa-user-check"></i>
+        Verification
+      </a>
+
+      <a href="post-internship.html">
+        <i class="fa-solid fa-briefcase"></i>
+        Post Internships
+      </a>
+
+      <a href="certificates.html">
+        <i class="fa-solid fa-certificate"></i>
+        Certificate Distribution
+      </a>
+
+      <a href="../login.html">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        Logout
+      </a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+      <h1>Dashboard Overview</h1>
+
+      <!-- Stats Cards -->
+      <div class="stats">
+        <div class="stat-card students">
+          <div class="stat-info">
+            <h3>520</h3>
+            <p>Total Students</p>
+          </div>
+          <i class="fa-solid fa-user-graduate"></i>
+        </div>
+
+        <div class="stat-card applications">
+          <div class="stat-info">
+            <h3>312</h3>
+            <p>Applications Received</p>
+          </div>
+          <i class="fa-solid fa-file-lines"></i>
+        </div>
+
+        <div class="stat-card payments">
+          <div class="stat-info">
+            <h3>₹2.4L</h3>
+            <p>Total Payments</p>
+          </div>
+          <i class="fa-solid fa-indian-rupee-sign"></i>
+        </div>
+
+        <div class="stat-card certificates">
+          <div class="stat-info">
+            <h3>185</h3>
+            <p>Certificates Issued</p>
+          </div>
+          <i class="fa-solid fa-award"></i>
+        </div>
+      </div>
+
+      <!-- Info Section -->
+      <div class="section">
+        <h2>Admin Instructions</h2>
+        <p>
+          From this panel, the admin can manage internships, verify student
+          applications, confirm payments, and distribute certificates. This
+          dashboard provides a real-time overview of all activities.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

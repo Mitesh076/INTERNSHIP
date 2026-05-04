@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>My Applications</title>
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, sans-serif;
+      }
+
+      body {
+        display: flex;
+        height: 100vh;
+        background: #f1f5f9;
+      }
+
+      /* Sidebar */
+      .sidebar {
+        width: 260px;
+        background: #0f172a;
+        color: white;
+        padding: 25px 20px;
+      }
+
+      .sidebar h2 {
+        text-align: center;
+        margin-bottom: 40px;
+        font-weight: 600;
+      }
+
+      .sidebar a {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 14px 16px;
+        color: #cbd5e1;
+        text-decoration: none;
+        border-radius: 10px;
+        margin-bottom: 12px;
+        transition: 0.3s;
+      }
+
+      .sidebar a i {
+        width: 20px;
+        text-align: center;
+      }
+
+      .sidebar a:hover {
+        background: #1e293b;
+        color: white;
+      }
+
+      .sidebar a.active {
+        background: #2563eb;
+        color: white;
+        box-shadow: 0 4px 12px rgba(37, 99, 235, 0.5);
+      }
+
+      /* Main */
+      .main {
+        flex: 1;
+        padding: 35px;
+        overflow-y: auto;
+      }
+
+      .main h1 {
+        color: #334155;
+        margin-bottom: 25px;
+      }
+
+      /* Application Cards */
+      .applications {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+        gap: 25px;
+      }
+
+      .app-card {
+        background: white;
+        padding: 22px;
+        border-radius: 16px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        position: relative;
+        transition: transform 0.3s;
+      }
+
+      .app-card:hover {
+        transform: translateY(-6px);
+      }
+
+      .app-card h3 {
+        color: #1e293b;
+        margin-bottom: 6px;
+      }
+
+      .company {
+        font-size: 14px;
+        color: #64748b;
+        margin-bottom: 12px;
+      }
+
+      .details span {
+        display: block;
+        font-size: 13px;
+        color: #475569;
+        margin-bottom: 6px;
+      }
+
+      /* Status Badge */
+      .status {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 600;
+      }
+
+      .pending {
+        background: #fef3c7;
+        color: #92400e;
+      }
+
+      .approved {
+        background: #dcfce7;
+        color: #166534;
+      }
+
+      .rejected {
+        background: #fee2e2;
+        color: #991b1b;
+      }
+
+      .date {
+        margin-top: 12px;
+        font-size: 12px;
+        color: #64748b;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>Student Panel</h2>
+
+      <a href="dashboard.html">
+        <i class="fa-solid fa-house"></i>
+        Dashboard
+      </a>
+
+      <a href="applications.html" class="active">
+        <i class="fa-solid fa-file-lines"></i>
+        My Applications
+      </a>
+
+      <a href="payments.html">
+        <i class="fa-solid fa-credit-card"></i>
+        Payments
+      </a>
+
+      <a href="certificates.html">
+        <i class="fa-solid fa-certificate"></i>
+        Certificates
+      </a>
+
+      <a href="../login.html">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        Logout
+      </a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+      <h1>My Internship Applications</h1>
+
+      <div class="applications">
+        <div class="app-card">
+          <span class="status pending">Pending</span>
+
+          <h3>Web Developer Intern</h3>
+          <p class="company">TechNova Pvt Ltd</p>
+
+          <div class="details">
+            <span>📍 Remote</span>
+            <span>⏳ 3 Months</span>
+            <span>💰 ₹999</span>
+          </div>
+
+          <p class="date">Applied on: 12 Jan 2026</p>
+        </div>
+
+        <div class="app-card">
+          <span class="status approved">Approved</span>
+
+          <h3>Frontend Developer Intern</h3>
+          <p class="company">Creative Minds</p>
+
+          <div class="details">
+            <span>📍 Ahmedabad</span>
+            <span>⏳ 2 Months</span>
+            <span>💰 ₹799</span>
+          </div>
+
+          <p class="date">Applied on: 5 Jan 2026</p>
+        </div>
+
+        <div class="app-card">
+          <span class="status rejected">Rejected</span>
+
+          <h3>UI/UX Design Intern</h3>
+          <p class="company">PixelCraft Studio</p>
+
+          <div class="details">
+            <span>📍 Remote</span>
+            <span>⏳ 1 Month</span>
+            <span>💰 Free</span>
+          </div>
+
+          <p class="date">Applied on: 28 Dec 2025</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Payments</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Segoe UI;
+      }
+      body {
+        display: flex;
+        height: 100vh;
+        background: #f1f5f9;
+      }
+
+      /* Sidebar */
+      .sidebar {
+        width: 260px;
+        background: #0f172a;
+        color: #fff;
+        padding: 25px;
+      }
+      .sidebar h2 {
+        text-align: center;
+        margin-bottom: 40px;
+      }
+      .sidebar a {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        color: #cbd5e1;
+        text-decoration: none;
+        padding: 14px;
+        border-radius: 10px;
+        margin-bottom: 12px;
+      }
+      .sidebar a:hover,
+      .sidebar a.active {
+        background: #2563eb;
+        color: white;
+      }
+
+      /* Main */
+      .main {
+        flex: 1;
+        padding: 35px;
+      }
+      .main h1 {
+        margin-bottom: 25px;
+        color: #1e293b;
+      }
+
+      .table-box {
+        background: white;
+        border-radius: 16px;
+        padding: 20px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        padding: 14px;
+        text-align: left;
+      }
+      th {
+        background: #f8fafc;
+        color: #475569;
+      }
+      tr:not(:last-child) {
+        border-bottom: 1px solid #e2e8f0;
+      }
+
+      .paid {
+        color: #166534;
+        font-weight: 600;
+      }
+      .pending {
+        color: #92400e;
+        font-weight: 600;
+      }
+
+      .pay-btn {
+        padding: 6px 14px;
+        background: #22c55e;
+        color: white;
+        border: none;
+        border-radius: 20px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="sidebar">
+      <h2>Student Panel</h2>
+      <a href="dashboard.html"><i class="fa fa-house"></i>Dashboard</a>
+      <a href="applications.html"><i class="fa fa-file"></i>My Applications</a>
+      <a class="active" href="#"><i class="fa fa-credit-card"></i>Payments</a>
+      <a href="certificates.html"
+        ><i class="fa fa-certificate"></i>Certificates</a
+      >
+    </div>
+
+    <div class="main">
+      <h1>Payment History</h1>
+
+      <div class="table-box">
+        <table>
+          <tr>
+            <th>Internship</th>
+            <th>Company</th>
+            <th>Amount</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+
+          <tr>
+            <td>Web Developer Intern</td>
+            <td>TechNova</td>
+            <td>₹999</td>
+            <td class="paid">Paid</td>
+            <td>-</td>
+          </tr>
+
+          <tr>
+            <td>Frontend Intern</td>
+            <td>Creative Minds</td>
+            <td>₹799</td>
+            <td class="pending">Pending</td>
+            <td><button class="pay-btn">Pay Now</button></td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </body>
+</html>

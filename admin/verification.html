@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Admin | Verification</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family:
+          Segoe UI,
+          Tahoma;
+      }
+
+      body {
+        display: flex;
+        height: 100vh;
+        background: #f1f5f9;
+      }
+
+      /* Sidebar */
+      .sidebar {
+        width: 270px;
+        background: #020617;
+        color: white;
+        padding: 25px;
+      }
+
+      .sidebar h2 {
+        text-align: center;
+        margin-bottom: 40px;
+      }
+
+      .sidebar a {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 14px 16px;
+        text-decoration: none;
+        color: #cbd5e1;
+        border-radius: 10px;
+        margin-bottom: 12px;
+      }
+
+      .sidebar a:hover,
+      .sidebar a.active {
+        background: #0ea5e9;
+        color: white;
+      }
+
+      /* Main */
+      .main {
+        flex: 1;
+        padding: 35px;
+        overflow-y: auto;
+      }
+
+      .main h1 {
+        margin-bottom: 25px;
+        color: #0f172a;
+      }
+
+      /* Table */
+      .table-box {
+        background: white;
+        padding: 25px;
+        border-radius: 18px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      th,
+      td {
+        padding: 15px;
+        text-align: left;
+      }
+
+      th {
+        background: #f8fafc;
+        color: #475569;
+      }
+
+      tr:not(:last-child) {
+        border-bottom: 1px solid #e2e8f0;
+      }
+
+      /* Status */
+      .pending {
+        color: #92400e;
+        font-weight: 600;
+      }
+
+      .approved {
+        color: #166534;
+        font-weight: 600;
+      }
+
+      .rejected {
+        color: #991b1b;
+        font-weight: 600;
+      }
+
+      /* Buttons */
+      .approve-btn {
+        background: #22c55e;
+        color: white;
+        border: none;
+        padding: 6px 14px;
+        border-radius: 20px;
+        cursor: pointer;
+        margin-right: 8px;
+      }
+
+      .reject-btn {
+        background: #ef4444;
+        color: white;
+        border: none;
+        padding: 6px 14px;
+        border-radius: 20px;
+        cursor: pointer;
+      }
+
+      .approve-btn:hover {
+        background: #16a34a;
+      }
+      .reject-btn:hover {
+        background: #dc2626;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>Admin Panel</h2>
+
+      <a href="dashboard.html">
+        <i class="fa-solid fa-gauge"></i>
+        Dashboard
+      </a>
+
+      <a href="payments.html">
+        <i class="fa-solid fa-credit-card"></i>
+        Payments
+      </a>
+
+      <a href="interns.html">
+        <i class="fa-solid fa-users"></i>
+        List of Interns
+      </a>
+
+      <a class="active" href="#">
+        <i class="fa-solid fa-user-check"></i>
+        Verification
+      </a>
+
+      <a href="post-internship.html">
+        <i class="fa-solid fa-briefcase"></i>
+        Post Internships
+      </a>
+
+      <a href="certificates.html">
+        <i class="fa-solid fa-certificate"></i>
+        Certificate Distribution
+      </a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+      <h1>Student Verification</h1>
+
+      <div class="table-box">
+        <table>
+          <tr>
+            <th>Student Name</th>
+            <th>Email</th>
+            <th>Internship</th>
+            <th>Company</th>
+            <th>Applied On</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+
+          <tr>
+            <td>Mitesh Patel</td>
+            <td>mitesh@gmail.com</td>
+            <td>Web Developer Intern</td>
+            <td>TechNova</td>
+            <td>12 Jan 2026</td>
+            <td class="pending">Pending</td>
+            <td>
+              <button class="approve-btn">Approve</button>
+              <button class="reject-btn">Reject</button>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Rahul Shah</td>
+            <td>rahul@gmail.com</td>
+            <td>Frontend Intern</td>
+            <td>Creative Minds</td>
+            <td>10 Jan 2026</td>
+            <td class="approved">Approved</td>
+            <td>-</td>
+          </tr>
+
+          <tr>
+            <td>Priya Mehta</td>
+            <td>priya@gmail.com</td>
+            <td>UI/UX Intern</td>
+            <td>PixelCraft</td>
+            <td>8 Jan 2026</td>
+            <td class="rejected">Rejected</td>
+            <td>-</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </body>
+</html>

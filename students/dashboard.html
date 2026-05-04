@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Student Dashboard</title>
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, sans-serif;
+      }
+
+      body {
+        display: flex;
+        height: 100vh;
+        background: #f1f5f9;
+      }
+
+      /* Sidebar */
+      .sidebar {
+        width: 260px;
+        background: #0f172a;
+        color: white;
+        padding: 25px 20px;
+      }
+
+      .sidebar h2 {
+        text-align: center;
+        margin-bottom: 40px;
+        font-weight: 600;
+        letter-spacing: 1px;
+      }
+
+      .sidebar a {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 14px 16px;
+        color: #cbd5e1;
+        text-decoration: none;
+        border-radius: 10px;
+        margin-bottom: 12px;
+        transition: all 0.3s ease;
+        font-size: 15px;
+      }
+
+      .sidebar a i {
+        font-size: 16px;
+        width: 20px;
+        text-align: center;
+      }
+
+      .sidebar a:hover {
+        background: #1e293b;
+        color: white;
+      }
+
+      .sidebar a.active {
+        background: #2563eb;
+        color: white;
+        box-shadow: 0 4px 12px rgba(37, 99, 235, 0.5);
+      }
+
+      /* Main Content */
+      .main {
+        flex: 1;
+        padding: 35px;
+        overflow-y: auto;
+      }
+
+      .main h1 {
+        margin-bottom: 25px;
+        color: #334155;
+      }
+
+      /* Internship Cards */
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 25px;
+      }
+
+      .card {
+        background: #ffffff;
+        padding: 22px;
+        border-radius: 16px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        transition: transform 0.3s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-6px);
+      }
+
+      .card h3 {
+        margin-bottom: 6px;
+        color: #1e293b;
+      }
+
+      .card p {
+        font-size: 14px;
+        color: #64748b;
+        margin-bottom: 12px;
+      }
+
+      .card span {
+        display: block;
+        font-size: 13px;
+        color: #475569;
+        margin-bottom: 6px;
+      }
+
+      .card input {
+        width: 100%;
+        padding: 9px;
+        margin-top: 10px;
+        border-radius: 8px;
+        border: 1px solid #cbd5e1;
+        font-size: 14px;
+      }
+
+      .card button {
+        margin-top: 14px;
+        width: 100%;
+        padding: 11px;
+        background: linear-gradient(135deg, #2563eb, #1d4ed8);
+        color: white;
+        border: none;
+        border-radius: 10px;
+        font-size: 15px;
+        cursor: pointer;
+        transition: opacity 0.3s ease;
+      }
+
+      .card button:hover {
+        opacity: 0.9;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>Student Panel</h2>
+
+      <a href="dashboard.html" class="active">
+        <i class="fa-solid fa-house"></i>
+        Dashboard
+      </a>
+
+      <a href="applications.html">
+        <i class="fa-solid fa-file-lines"></i>
+        My Applications
+      </a>
+
+      <a href="payments.html">
+        <i class="fa-solid fa-credit-card"></i>
+        Payments
+      </a>
+
+      <a href="certificates.html">
+        <i class="fa-solid fa-certificate"></i>
+        Certificates
+      </a>
+
+      <a href="../login.html">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        Logout
+      </a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+      <h1>Available Internships</h1>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Web Developer Intern</h3>
+          <p>TechNova Pvt Ltd</p>
+
+          <span>📍 Remote</span>
+          <span>⏳ 3 Months</span>
+          <span>💰 ₹999</span>
+
+          <button>Apply Internship</button>
+        </div>
+
+        <div class="card">
+          <h3>Frontend Developer Intern</h3>
+          <p>Creative Minds</p>
+
+          <span>📍 Ahmedabad</span>
+          <span>⏳ 2 Months</span>
+          <span>💰 ₹799</span>
+
+          <button>Apply Internship</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
